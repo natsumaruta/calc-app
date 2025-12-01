@@ -44,6 +44,7 @@ $calculateResult = function () {
     }
 };
 
+//URLが開かれた時に行う処理
 mount(function () {
     $this->getOperatorSymbol();
     $this->calculateResult();
@@ -51,7 +52,7 @@ mount(function () {
 
 ?>
 
-<div>
-    <h1>計算結果</h1>
-    <p>{{ $value1 }} {{ $operatorSymbol }} {{ $value2 }} = {{ $result }}</p>
+<div class="m-2">
+    <h1 class="text-3xl font-bold my-7 ml-4"><span class="green">計算結果</span></h1>
+    <p class="text-lg font-semibold my-7 ml-4">{{ $value1 }} {{ $operatorSymbol }} {{ $value2 }} = {{ $result }}</p>
 </div>
