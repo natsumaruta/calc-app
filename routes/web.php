@@ -8,4 +8,3 @@ Route::get('/', function () {
 });
 
 Volt::route('/calcs/{value1}/{operator}/{value2}', 'calc');
-
